@@ -7,6 +7,9 @@
             "email": "42550564@qq.com"
         },
         "license": "MIT",
+        "swiftpmConfig": {
+            "name": "RCTCordova"
+        },
         "keywords": [
             "react-native",
             "react-component",
