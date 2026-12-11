@@ -20,7 +20,7 @@ let package = Package(
                 .product(name: "ReactNativeDependenciesHeaders", package: "ReactNative"),
                 .product(name: "ReactAppHeaders", package: "React-GeneratedCode")
             ],
-            path: "ios/RCTCordova",
+            path: "RCTCordova",
             publicHeadersPath: ".",
             linkerSettings: [
                 .linkedFramework("UIKit"),
